@@ -156,3 +156,5 @@ man sed
 __vsc_prompt_cmd_original
 echo -E "$(echo ' M e ' | sed 's/^ *| *$//g')."
 echo "$(echo ' M e ' | sed -E 's/^ *| *$//g')."
+./bike-shop.sh
+./bike-shop.sh
