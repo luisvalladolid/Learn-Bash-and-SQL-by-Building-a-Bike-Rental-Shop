@@ -86,3 +86,4 @@ chmod +x bike-shop.sh
 1
 ./bike-shop.sh
 [[ a =~ [0-9] ]]
+[[ a1 =~ [0-9] ]]
